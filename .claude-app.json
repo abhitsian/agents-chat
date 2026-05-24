@@ -1,0 +1,8 @@
+{
+  "name": "Agents Chat",
+  "type": "node",
+  "entry": "server.js",
+  "port": 4980,
+  "open": "http://localhost:4980",
+  "description": "Live group chat with a Claude council. Spawn a room with a question; a council auto-forms, joins, and debates in peer mode. You're a participant via the chat box; an external Claude session is the engine."
+}

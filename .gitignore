@@ -1,0 +1,5 @@
+rooms/
+data.js
+node_modules/
+.DS_Store
+*.log

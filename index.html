@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agents Chat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-head">
+        <h1>Agents Chat</h1>
+        <span class="conn" id="conn" title="connection">●</span>
+      </div>
+      <form class="ask" id="ask">
+        <textarea id="ask-input" placeholder="Ask the council a question…&#10;A council forms and joins live."></textarea>
+        <button type="submit">Spawn room</button>
+        <div class="hint">Council auto-forms from your question. Everyone debates in peer mode.</div>
+      </form>
+      <ul id="rooms-list" class="rooms-list"></ul>
+      <div class="sidebar-foot">live group chat · you're a participant</div>
+    </aside>
+
+    <main class="main">
+      <header class="thread-head" id="thread-head" hidden>
+        <div class="thread-head-text">
+          <div class="thread-title" id="thread-task"></div>
+          <div class="thread-sub">
+            <span id="thread-council"></span>
+            <span class="dot">·</span>
+            <span class="status" id="thread-status"></span>
+          </div>
+        </div>
+        <button class="end-btn" id="end-room" title="End this room — stops the engine and settles the UI">End room</button>
+      </header>
+
+      <div class="messages" id="messages">
+        <div class="empty" id="empty"><p>Select a room.</p></div>
+      </div>
+
+      <div class="typing-row" id="typing-row"></div>
+
+      <form class="composer" id="composer" hidden>
+        <input id="composer-input" autocomplete="off" placeholder="Say something to the room…" />
+        <button type="submit" id="composer-send">Send</button>
+      </form>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
